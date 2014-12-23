@@ -29,13 +29,26 @@ Wiki table of contents:
 * [Complete example code](https://github.com/appfeel/tappx-phonegap/wiki/Complete-example-code)
 * [Contributing](https://github.com/appfeel/tappx-phonegap/wiki/Contributing)
 
-With this plugin you can show AdMob ads as easy as:
+With this plugin you can show Tappx ads as easy as:
 
-    tappx.createBannerView({publisherId: "ca-app-pub-8440343014846849/3119840614"});
+```javascript
+    tappx.createBannerView({
+      publisherId:    "NONE",
+      tappxIdiOs:     "/120940746/Pub-2702-iOS-8226",
+      tappxIdAndroid: "/120940746/Pub-2700-Android-8171",
+      tappxShare:     1
+    });
+````
 
 Or
 
-    tappx.requestInterstitialAd({interstitialAdId: "ca-app-pub-8440343014846849/4596573817", autoShowInterstitial: true});
+    tappx.createBannerView({
+      publisherId:    "NONE",
+      tappxIdiOs:     "/120940746/Pub-2702-iOS-8226",
+      tappxIdAndroid: "/120940746/Pub-2700-Android-8171",
+      tappxShare:     1,
+      autoShowInterstitial: true
+    });
 
 ---
 ## Platform SDK supported ##
