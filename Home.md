@@ -1,1 +1,57 @@
-Welcome to the tappx-phonegap wiki!
+Welcome to Tappx Phonegap plugin. This plugin allows you to **monetize** your Cordova, Phonegap, Intel XDK or Ionic apps with Tappx and AdMob ads. [Tappx](http://www.tappx.com/?h=dec334d63287772de859bdb4e977fce6) is a **FREE** ad exchange community that enables you to exchange ads between community apps.
+
+Wiki table of contents:
+
+* [Table of contents](https://github.com/appfeel/tappx-phonegap/wiki/Table-of-contents)
+* [Change Log](https://github.com/appfeel/tappx-phonegap/wiki/Change-Log)
+* [Testimonials](https://github.com/appfeel/tappx-phonegap/wiki/Testimonials)
+* [Setup](https://github.com/appfeel/tappx-phonegap/wiki/Setup)
+* [Angular.js, Ionic apps](https://github.com/appfeel/tappx-phonegap/wiki/Angular.js,-Ionic-apps)
+* [Javascript API](https://github.com/appfeel/tappx-phonegap/wiki/Javascript-API)
+  * [setOptions](https://github.com/appfeel/tappx-phonegap/wiki/setOptions)
+  * Banners
+    * [createBannerView](https://github.com/appfeel/tappx-phonegap/wiki/createBannerView)
+    * [showAd](https://github.com/appfeel/tappx-phonegap/wiki/showAd)
+    * [destroyBannerView](https://github.com/appfeel/tappx-phonegap/wiki/destroyBannerView)
+  * Interstitials
+    * [requestInterstitialAd](https://github.com/appfeel/tappx-phonegap/wiki/requestInterstitialAd)
+    * [showInterstitialAd](https://github.com/appfeel/tappx-phonegap/wiki/showInterstitialAd)
+  * In app purchase
+    * [recordResolution](https://github.com/appfeel/tappx-phonegap/wiki/recordResolution)
+    * [recordPlayBillingResolution](https://github.com/appfeel/tappx-phonegap/wiki/recordPlayBillingResolution)
+  * [Events](https://github.com/appfeel/tappx-phonegap/wiki/Events)
+    * [onAdLoaded] (https://github.com/appfeel/tappx-phonegap/wiki/Events#admobeventsonadloaded)
+    * [onAdFailedToLoad](https://github.com/appfeel/tappx-phonegap/wiki/Events#admobeventsonadfailedtoload)
+    * [onAdOpened](https://github.com/appfeel/tappx-phonegap/wiki/Events#admobeventsonadopened)
+    * [onAdClosed](https://github.com/appfeel/tappx-phonegap/wiki/Events#admobeventsonadclosed)
+    * [onAdLeftApplication](https://github.com/appfeel/tappx-phonegap/wiki/Events#admobeventsonadleftapplication)
+    * [onInAppPurchaseRequested](https://github.com/appfeel/tappx-phonegap/wiki/Events#admobeventsoninapppurchaserequested)
+* [Complete example code](https://github.com/appfeel/tappx-phonegap/wiki/Complete-example-code)
+* [Contributing](https://github.com/appfeel/tappx-phonegap/wiki/Contributing)
+
+With this plugin you can show AdMob ads as easy as:
+
+    tappx.createBannerView({publisherId: "ca-app-pub-8440343014846849/3119840614"});
+
+Or
+
+    tappx.requestInterstitialAd({interstitialAdId: "ca-app-pub-8440343014846849/4596573817", autoShowInterstitial: true});
+
+![Integrate cordova admob plugin](https://github.com/appfeel/tappx-phonegap/blob/master/demo/integrate-admob-cordova.gif)
+
+---
+## Platform SDK supported ##
+
+* iOS, using AdMob SDK for iOS, v6.12.2
+* Android, using Google Play Service for Android, v6.1
+
+---
+## Demo projects: ##
+- [Intel XDK](https://github.com/appfeel/admob-google-xdk)
+- [Cordova/PhoneGap CLI](https://github.com/appfeel/admob-google-demo)
+- [PhoneGap Build](https://github.com/appfeel/admob-phonegap-build-demo)
+
+---
+You can support this project by sharing 2% Ad traffic (it's not mandatory: if you are unwilling to share, please fork and remove the donation code).
+
+Love the project? Wanna buy me a coffee (or a beer :D)? [Click here](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=ELWJTK68B9A54&item_name=AppFeel+admob+for+cordova&item_number=com%2eadmob%2egoogle)
