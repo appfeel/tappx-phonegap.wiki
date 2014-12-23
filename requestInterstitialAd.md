@@ -1,0 +1,13 @@
+Request an interstitial ad. 
+ 
+*Note:* If `options.autoShowInterstitial` is set to true, the ad will automatically be displayed. Otherwise you need to call `showInterstitialAd()` when `tappx.events.onAdLoaded` event is raised.
+
+If you already called `tappx.requestInterstitialAd()` but the interstitial has never been shown, the following calls to `tappx.requestInterstitialAd()` will result in the ad being inmediately available (the one that was obtained in the first call).
+
+```javascript
+tappx.requestInterstitialAd(options, success, fail);
+```
+
+* options: setup options (see [options](https://github.com/appfeel/tappx-phonegap/wiki/setOptions#options)).
+* success: success callback.
+* failure: failure callback.
