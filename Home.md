@@ -37,7 +37,7 @@ Or
 
     tappx.requestInterstitialAd({interstitialAdId: "ca-app-pub-8440343014846849/4596573817", autoShowInterstitial: true});
 
-![Integrate cordova admob plugin](https://github.com/appfeel/tappx-phonegap/blob/master/demo/integrate-admob-cordova.gif)
+![Integrate cordova admob plugin](https://github.com/appfeel/admob-google-cordova/blob/master/demo/integrate-admob-cordova.gif)
 
 ---
 ## Platform SDK supported ##
