@@ -13,7 +13,7 @@ In this wiki you can read about the following topics:
   * [setOptions](https://github.com/appfeel/tappx-phonegap/wiki/setOptions)
   * Banners
     * [createBannerView](https://github.com/appfeel/tappx-phonegap/wiki/createBannerView)
-    * [showAd](https://github.com/appfeel/tappx-phonegap/wiki/showAd)
+    * [showBannerAd](https://github.com/appfeel/tappx-phonegap/wiki/showBannerAd)
     * [destroyBannerView](https://github.com/appfeel/tappx-phonegap/wiki/destroyBannerView)
   * Interstitials
     * [requestInterstitialAd](https://github.com/appfeel/tappx-phonegap/wiki/requestInterstitialAd)
