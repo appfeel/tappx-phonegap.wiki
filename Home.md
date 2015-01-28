@@ -40,14 +40,14 @@ With this plugin you can show Tappx ads as easy as:
     });
 ````
 
-Or
+Or if you don't want the interstitial to be shown inmediately (you can show it via `onAdLoaded` callback)
 
     tappx.createBannerView({
       publisherId:    "NONE",
       tappxIdiOs:     "/120940746/Pub-2702-iOS-8226",
       tappxIdAndroid: "/120940746/Pub-2700-Android-8171",
       tappxShare:     1,
-      autoShowInterstitial: true
+      autoShowInterstitial: false
     });
 
 ---
