@@ -1,4 +1,4 @@
-This plugin is designed to support Ionic apps (which are based in Angular.js) in three simple steps:
+This plugin is designed to support Ionic apps (which are based in Angular.js) in three simple steps (doesn't need ngCordova):
 
 *Note: As this plugin was originally written to support admob, some variable, tags and/or names reffer to `admob` and they will remain like this in the near future. For example, `admobModule`, `admobSvcProvider` and `admobSvc`.*
 
