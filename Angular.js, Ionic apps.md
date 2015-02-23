@@ -1,14 +1,21 @@
-This plugin is designed to support Ionic apps, which are based in Angular.js.
+This plugin is designed to support Ionic apps (which are based in Angular.js) in three simple steps:
 
 *Note: As this plugin was originally written to support admob, some variable, tags and/or names reffer to `admob` and they will remain like this in the near future. For example, `admobModule`, `admobSvcProvider` and `admobSvc`.*
 
-Include the following script in your `index.html` (just it, no need to copy any file: the plugin is in charge to copy the script when the app is prepared):
+
+- Install the plugin as usual ([see here](https://github.com/appfeel/tappx-phonegap/wiki/Setup)):
+
+```
+    ionic plugin add com.ads.tappx
+```
+
+- Include the following script in your `index.html` (just it, no need to copy any file: the plugin is in charge to copy the script when the app is prepared):
 
 ```html
     <script src="lib/angular-admob/angular-admob.js"></script>
 ```
 
-Here is a quick example on how to use Admob plugin with Angular.js based apps, for example Ionic:
+- Call AdMob from your Ionic app. Here is a quick example:
 
 ```javascript
     var app = angular.module('myApp', ['admobModule']);
