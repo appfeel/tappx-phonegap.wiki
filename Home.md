@@ -34,8 +34,8 @@ With this plugin you can show Tappx ads as easy as:
 ```javascript
     tappx.createBannerView({
       publisherId:    "NONE",
-      tappxIdiOs:     "/120940746/Pub-2702-iOS-8226",
-      tappxIdAndroid: "/120940746/Pub-2700-Android-8171",
+      tappxIdiOs:     "/XXXXXXXXX/Pub-XXXX-iOS-IIII",
+      tappxIdAndroid: "/XXXXXXXXX/Pub-XXXX-Android-AAAA",
       tappxShare:     1
     });
 ````
@@ -44,8 +44,8 @@ Or if you don't want the interstitial to be shown inmediately (you can show it v
 
     tappx.createBannerView({
       publisherId:    "NONE",
-      tappxIdiOs:     "/120940746/Pub-2702-iOS-8226",
-      tappxIdAndroid: "/120940746/Pub-2700-Android-8171",
+      tappxIdiOs:     "/XXXXXXXXX/Pub-XXXX-iOS-IIII",
+      tappxIdAndroid: "/XXXXXXXXX/Pub-XXXX-Android-AAAA",
       tappxShare:     1,
       autoShowInterstitial: false
     });

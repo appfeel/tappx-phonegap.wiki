@@ -34,10 +34,10 @@ Available values are (see [Google Docs](https://developers.google.com/mobile-ads
 *Example (those are also the default options, except tappxId's, which are empty by default):*
 ```javascript
 {
-  publisherId:          "ca-app-pub-8440343014846849/3119840614",
-  interstitialAdId:     "ca-app-pub-8440343014846849/4596573817",
-  tappxIdiOs:           "/120940746/Pub-2702-iOS-8226",
-  tappxIdAndroid:       "/120940746/Pub-2700-Android-8171",
+  publisherId:          "ca-app-pub-XXXXXXXXXXXXXXXX/BBBBBBBBBB",
+  interstitialAdId:     "ca-app-pub-XXXXXXXXXXXXXXXX/IIIIIIIIII",
+  tappxIdiOs:           "/XXXXXXXXX/Pub-XXXX-iOS-IIII",
+  tappxIdAndroid:       "/XXXXXXXXX/Pub-XXXX-Android-AAAA",
   tappxShare:           0.5,
   adSize:               tappx.AD_SIZE.SMART_BANNER,
   bannerAtTop:          false,
@@ -56,12 +56,12 @@ You can optionally configure Tappx plugin with `createBannerView(options)` and `
 
 ```javascript
 tappx.createBannerView({
-  publisherId:          "ca-app-pub-8440343014846849/3119840614"
+  publisherId:          "ca-app-pub-XXXXXXXXXXXXXXXX/BBBBBBBBBB"
 });
 
 tappx.requestInterstitialAd({
-  publisherId:          "ca-app-pub-8440343014846849/3119840614",
-  interstitialAdId:     "ca-app-pub-8440343014846849/4596573817",
+  publisherId:          "ca-app-pub-XXXXXXXXXXXXXXXX/BBBBBBBBBB",
+  interstitialAdId:     "ca-app-pub-XXXXXXXXXXXXXXXX/IIIIIIIIII",
   autoShowInterstitial: true
 });
   
