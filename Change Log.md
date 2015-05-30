@@ -1,7 +1,15 @@
+#### June-2015 ####
+
+* Support for cordova >= 4.0.0
+* Support for cordova < 4.0.0
+* Update Google Play Services (externally located)
+* Remove unused dependencies
+
+#### May-2015 ####
+
+* Set maximum cordova version supported to < 4.0.0
 
 #### Dec-2014: ####
-
-* **Tappx**: Separate Tappx Github repo to bring additional documentation and clarify usage.
 
 * **Ionic, Angular.js**: Add support for [Angular.js](https://angularjs.org) based apps, for example [Ionic](http://ionicframework.com).
 

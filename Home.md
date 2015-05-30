@@ -54,7 +54,7 @@ Or if you don't want the interstitial to be shown inmediately (you can show it v
 ## Platform SDK supported ##
 
 * iOS, using AdMob SDK for iOS, v7.0.0
-* Android, using Google Play Service for Android, v6.5
+* Android, using Google Play Service for Android, v7.5
 
 ---
 ## Demo projects: ##
