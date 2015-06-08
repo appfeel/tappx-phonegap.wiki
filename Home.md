@@ -53,7 +53,7 @@ Or if you don't want the interstitial to be shown inmediately (you can show it v
 ---
 ## Platform SDK supported ##
 
-* iOS, using AdMob SDK for iOS, v7.0.0
+* iOS, using AdMob SDK for iOS, v7.3.5
 * Android, using Google Play Service for Android, v7.5
 
 ---
