@@ -1,22 +1,22 @@
 To install this plugin with [Cordova CLI (Command-line Interface)](http://cordova.apache.org/docs/en/edge/guide_cli_index.md.html#The%20Command-line%20Interface), use one of the following command lines:
 
-* `cordova plugin add com.ads.tappx`
+* `cordova plugin add tappx-phonegap`
 * `cordova plugin add https://github.com/appfeel/tappx-phonegap.git`
 
 If you are using the Phonegap CLI, you should use one of the following command lines:
 
-* `phonegap local plugin add com.ads.tappx`
+* `phonegap local plugin add tappx-phonegap`
 * `phonegap local plugin add https://github.com/appfeel/tappx-phonegap.git`
 
 To use in [Phonegap Build](https://build.phonegap.com), place the following tag in your `config.xml` file:
 
 ```xml
-<gap:plugin name="com.ads.tappx" source="plugins.cordova.io" />
+<gap:plugin name="tappx-phonegap" source="npm" />
 ```
 
 To use with [Ionic Framework](http://ionicframework.com/), use one of the following command lines:
 
-* `ionic plugin add com.ads.tappx`
+* `ionic plugin add tappx-phonegap`
 * `ionic plugin add https://github.com/appfeel/tappx-phonegap.git`
 
 ---
