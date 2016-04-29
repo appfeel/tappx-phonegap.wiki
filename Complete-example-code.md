@@ -20,7 +20,7 @@ Note that the tappx ads are configured inside `onDeviceReady()`. This is because
         tappx.setOptions({
           publisherId:      admobid.banner,
           interstitialAdId: admobid.interstitial,
-          tappxIdiOs:       "/XXXXXXXXX/Pub-XXXX-iOS-IIII",
+          tappxIdiOS:       "/XXXXXXXXX/Pub-XXXX-iOS-IIII",
           tappxIdAndroid:   "/XXXXXXXXX/Pub-XXXX-Android-AAAA",
           tappxShare:       0.5
         });
