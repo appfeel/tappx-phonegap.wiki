@@ -53,8 +53,8 @@ Or if you don't want the interstitial to be shown inmediately (you can show it v
 ---
 ## Platform SDK supported ##
 
-* iOS, using AdMob SDK for iOS, v7.3.5
-* Android, using Google Play Service for Android, v7.5
+* iOS, using AdMob SDK for iOS, v7.13.1
+* Android, using latest Google Play Service for Android (via gradle)
 
 ---
 ## Demo projects: ##
